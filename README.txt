@@ -1,1 +1,1 @@
-v6.18.5 succession reminders. Upload index.html and sw.js together after creating an app backup. Adds estimated dates, linked review tasks, suggested calendar entries, timing labels, and a Dashboard attention badge.
+v6.18.6 succession prompt. Upload index.html and sw.js together after backing up. After an eligible planting starts successfully, choose Plan succession, Not now, or Don't ask again for this planting.
