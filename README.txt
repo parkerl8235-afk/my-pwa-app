@@ -1,1 +1,1 @@
-Exact v6.18.3 master-import patch. Upload index.html and sw.js only. Keep the existing latoya-2027-master-data.json in the repository.
+v6.18.4 Succession update. Upload index.html and sw.js together. Back up the app before deployment. Succession records use their own local storage and do not alter existing Planned or Active records until Start succession sends a linked record into Planned.
