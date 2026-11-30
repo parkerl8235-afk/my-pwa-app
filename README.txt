@@ -1,1 +1,1 @@
-v6.18.4 Succession update. Upload index.html and sw.js together. Back up the app before deployment. Succession records use their own local storage and do not alter existing Planned or Active records until Start succession sends a linked record into Planned.
+v6.18.5 succession reminders. Upload index.html and sw.js together after creating an app backup. Adds estimated dates, linked review tasks, suggested calendar entries, timing labels, and a Dashboard attention badge.
