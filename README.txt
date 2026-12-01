@@ -1,1 +1,1 @@
-v6.18.6 succession prompt. Upload index.html and sw.js together after backing up. After an eligible planting starts successfully, choose Plan succession, Not now, or Don't ask again for this planting.
+v6.18.8 combined update. Upload index.html and sw.js together after backing up. Includes the finalized Zone Master, read-only location availability, and safe descriptive A-G labels across screens. Internal stored area codes remain A-G. No MutationObserver and no data migration are used.
