@@ -1,1 +1,1 @@
-v6.19.3 corrective release. Includes the working Start Nursery Batch Cancel fix and a dedicated Nursery transplant confirmation. Choosing Transplant no longer acts as a simple board-stage move; it requires date, destination, and quantity, then clears germinating counts and records transplanted quantity.
+v6.19.4 corrective release. Includes v6.19.3 Cancel and Nursery transplant fixes plus a repair for the Yes, Start Selected Plants confirmation loop. Confirmation now calls the existing batch-start handler once instead of resubmitting through the confirmation interceptor.
