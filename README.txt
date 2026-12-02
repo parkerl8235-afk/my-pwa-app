@@ -1,1 +1,1 @@
-v6.18.9 Nursery Batch Start and Printable Checklist. Upload index.html and sw.js together after backup. This uses the existing Start this planting workflow for each selected PlanID, creates one grouped Nursery summary, and prints an offline checklist. No QR codes or cell mapping.
+v6.19.0 Nursery Batch Safety. Upload index.html and sw.js together after backup. Adds Preview/Print Checklist Only with no data changes and requires a separate confirmation screen before any selected Planned records are started.
