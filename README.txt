@@ -1,1 +1,1 @@
-v6.19.0 Nursery Batch Safety. Upload index.html and sw.js together after backup. Adds Preview/Print Checklist Only with no data changes and requires a separate confirmation screen before any selected Planned records are started.
+v6.19.1 Nursery Batch Progress and Bonus Plants. Upload index.html and sw.js together after backup. Adds grouped progress counts, Bonus Plants, partial transplanting, remaining checklists, garden assignment, backups, giveaways, and discard history. Existing planting engine and map are unchanged.
