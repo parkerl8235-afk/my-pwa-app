@@ -1,1 +1,1 @@
-v6.19.7 Nursery Batch Reviews. Adds explicit Germination Review, Seedling Review, Ready Review, and Transplant Allocation. Resow attempts remain in the same variety row. Bonus Plants are created only from explicit Ready allocation. Built from the attached v6.19.6 files.
+v6.19.0 Nursery Batch Safety. Upload index.html and sw.js together after backup. Adds Preview/Print Checklist Only with no data changes and requires a separate confirmation screen before any selected Planned records are started.
