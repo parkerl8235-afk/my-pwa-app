@@ -1,1 +1,1 @@
-v6.18.8 combined update. Upload index.html and sw.js together after backing up. Includes the finalized Zone Master, read-only location availability, and safe descriptive A-G labels across screens. Internal stored area codes remain A-G. No MutationObserver and no data migration are used.
+v6.18.9 Nursery Batch Start and Printable Checklist. Upload index.html and sw.js together after backup. This uses the existing Start this planting workflow for each selected PlanID, creates one grouped Nursery summary, and prints an offline checklist. No QR codes or cell mapping.
