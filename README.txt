@@ -1,1 +1,1 @@
-v6.19.0 Nursery Batch Safety. Upload index.html and sw.js together after backup. Adds Preview/Print Checklist Only with no data changes and requires a separate confirmation screen before any selected Planned records are started.
+v6.20.0 Nursery Batch Reviews. Built cleanly from stable v6.19.0. Adds v2 grouped batches, explicit Germination/Seedling/Ready/Allocation reviews, resow attempts, Bonus Plants, migration preview, and working Cancel behavior. Existing v1 and independent Nursery records remain intact.
