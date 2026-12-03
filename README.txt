@@ -1,1 +1,1 @@
-v6.20.0 Nursery Batch Reviews. Built cleanly from stable v6.19.0. Adds v2 grouped batches, explicit Germination/Seedling/Ready/Allocation reviews, resow attempts, Bonus Plants, migration preview, and working Cancel behavior. Existing v1 and independent Nursery records remain intact.
+v6.21.0 adds Nursery navigation order Planned, Batch Progress, Bonus Plants, Batch History; completed crop archive; succession opportunity on completion; context-aware Process Ready button; printable batch checklist; disposable test-data install/reset/remove with snapshots and rollback.
