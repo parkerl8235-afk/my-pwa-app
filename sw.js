@@ -1,4 +1,4 @@
-const CACHE='garden-plan-v6245-growbag-row';
+const CACHE='garden-plan-v6248-feed-area';
 const A=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./garden-map.png'];
 // Bypass the browser HTTP cache on install so a stale index.html is never re-cached.
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>Promise.all(A.map(u=>c.add(new Request(u,{cache:'reload'}))))).then(()=>self.skipWaiting())));
